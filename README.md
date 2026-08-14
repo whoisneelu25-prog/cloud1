@@ -38,43 +38,7 @@ If your teacher asks you to show them the project running on your computer, foll
 5. **Open the Website**
    Open your browser and navigate to: [http://localhost:5173](http://localhost:5173)
 
----
 
-## 🚀 How to Push to GitHub
-
-To show off your code on GitHub, follow these steps in your terminal from the root folder of the project:
-
-1. **Initialize Git**
-   ```bash
-   git init
-   ```
-
-2. **Create a `.gitignore` file** (to avoid uploading heavy modules)
-   ```bash
-   echo "node_modules/" > .gitignore
-   echo "backend/node_modules/" >> .gitignore
-   echo "frontend/node_modules/" >> .gitignore
-   echo ".env" >> .gitignore
-   echo "backend/uploads/" >> .gitignore
-   ```
-
-3. **Add and Commit your files**
-   ```bash
-   git add .
-   git commit -m "Initial commit: Cloud PDF Organizer"
-   ```
-
-4. **Link to GitHub and Push**
-   - Go to [GitHub](https://github.com/) and create a new repository (do not add a README or .gitignore there).
-   - Copy the URL of your new repository.
-   - Run these commands, replacing `<YOUR_REPO_URL>` with the link you copied:
-   ```bash
-   git remote add origin <YOUR_REPO_URL>
-   git branch -M main
-   git push -u origin main
-   ```
-
----
 
 ## Features Included
 - **Dashboard Statistics**: Automatically calculates total PDFs and total storage used.
