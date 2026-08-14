@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Clinic Queue Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark">✚</div>
+                <span>CareFlow</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Overview</a>
+                <a class="active" href="dashboard.html">Dashboard</a>
+                <a href="register.html">Patient Register</a>
+                <a href="queue.html">Queue Board</a>
+                <a href="doctor.html">Doctor Panel</a>
+                <a href="admin.html">Admin Panel</a>
+            </nav>
+            <div class="sidebar-footer">
+                Hospital command center for active patient flow.
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">Operations hub</p>
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="topbar-actions">
+                    <span class="chip">Queue active</span>
+                    <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+                </div>
+            </header>
+
+            <section class="hero-card dashboard-hero">
+                <div>
+                    <p class="eyebrow">Welcome back</p>
+                    <h2>Keep the clinic running smoothly</h2>
+                    <p>Monitor live patient counts, next token, and urgent follow-ups from one place.</p>
+                </div>
+            </section>
+
+            <section class="stats-grid">
+                <div class="card">
+                    <h3>Total patients</h3>
+                    <div class="value" id="totalPatients">0</div>
+                </div>
+                <div class="card">
+                    <h3>Waiting</h3>
+                    <div class="value" id="waitingPatients">0</div>
+                </div>
+                <div class="card">
+                    <h3>Completed</h3>
+                    <div class="value" id="completedPatients">0</div>
+                </div>
+                <div class="card">
+                    <h3>Current token</h3>
+                    <div class="value" id="currentToken">N/A</div>
+                </div>
+                <div class="card">
+                    <h3>Next token</h3>
+                    <div class="value" id="nextToken">N/A</div>
+                </div>
+            </section>
+
+            <section class="content-grid">
+                <div class="panel">
+                    <h3>Recent activity</h3>
+                    <ul id="recentActivity" class="activity-list"></ul>
+                </div>
+                <div class="panel">
+                    <h3>Quick actions</h3>
+                    <div class="quick-actions">
+                        <button class="btn btn-primary" id="registerPatientBtn">Register patient</button>
+                        <button class="btn btn-secondary" id="manageQueueBtn">Open queue</button>
+                        <button class="btn btn-ghost" id="doctorPanelBtn">Doctor panel</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

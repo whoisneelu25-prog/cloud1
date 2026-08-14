@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Management</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark">✚</div>
+                <span>CareFlow</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Overview</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="register.html">Patient Register</a>
+                <a class="active" href="queue.html">Queue Board</a>
+                <a href="doctor.html">Doctor Panel</a>
+                <a href="admin.html">Admin Panel</a>
+            </nav>
+            <div class="sidebar-footer">
+                Real-time view of waiting and completed patients.
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <div class="container">
+                <div class="hero-card">
+                    <div>
+                        <p class="eyebrow">Queue board</p>
+                        <h2>Monitor active patient flow</h2>
+                        <p>Track the current token, the next patient, and the completed queue.</p>
+                    </div>
+                </div>
+
+                <section class="stats-grid">
+                    <div class="card">
+                        <h3>Current token</h3>
+                        <div class="value" id="current-token">Loading...</div>
+                    </div>
+                    <div class="card">
+                        <h3>Next token</h3>
+                        <div class="value" id="next-token">Loading...</div>
+                    </div>
+                </section>
+
+                <div class="form-card">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="search-token">Search token</label>
+                            <input type="text" id="search-token" placeholder="Search by token">
+                        </div>
+                        <div class="form-group">
+                            <label for="filter-doctor">Filter by doctor</label>
+                            <select id="filter-doctor">
+                                <option value="">All doctors</option>
+                                <option value="Dr. Rao">Dr. Rao</option>
+                                <option value="Dr. Patel">Dr. Patel</option>
+                                <option value="Dr. Singh">Dr. Singh</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="content-grid">
+                    <div class="panel">
+                        <h3>Waiting queue</h3>
+                        <div id="waiting-queue-list" class="queue-list"></div>
+                    </div>
+                    <div class="panel">
+                        <h3>Completed queue</h3>
+                        <div id="completed-queue-list" class="queue-list"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <div id="loading-spinner" class="spinner" style="display:none;"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/queue.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Clinic Queue Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark">✚</div>
+                <span>CareFlow</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Overview</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="register.html">Patient Register</a>
+                <a href="queue.html">Queue Board</a>
+                <a href="doctor.html">Doctor Panel</a>
+                <a class="active" href="admin.html">Admin Panel</a>
+            </nav>
+            <div class="sidebar-footer">
+                Administrative view for patient records and queue oversight.
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <div class="container">
+                <div class="hero-card">
+                    <div>
+                        <p class="eyebrow">Administration</p>
+                        <h2>Patient management</h2>
+                        <p>Search, review, and refresh patient records from a centralized panel.</p>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="search">Search patients</label>
+                            <input type="text" id="search" placeholder="Search by name or token">
+                        </div>
+                        <div class="form-group">
+                            <button class="btn btn-primary" id="refresh" type="button">Refresh list</button>
+                        </div>
+                    </div>
+                    <div class="table-wrap" style="margin-top: 16px;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Age</th>
+                                    <th>Gender</th>
+                                    <th>Mobile</th>
+                                    <th>Doctor</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="patient-table-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

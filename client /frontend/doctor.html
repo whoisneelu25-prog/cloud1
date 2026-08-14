@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Panel - Clinic Queue Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark">✚</div>
+                <span>CareFlow</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Overview</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="register.html">Patient Register</a>
+                <a href="queue.html">Queue Board</a>
+                <a class="active" href="doctor.html">Doctor Panel</a>
+                <a href="admin.html">Admin Panel</a>
+            </nav>
+            <div class="sidebar-footer">
+                Doctor-focused view for calling the next patient.
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <div class="container">
+                <div class="hero-card">
+                    <div>
+                        <p class="eyebrow">Doctor workspace</p>
+                        <h2>Current patient</h2>
+                        <p id="patient-info">Select the next patient from the queue to begin consultation.</p>
+                    </div>
+                </div>
+
+                <section class="content-grid">
+                    <div class="panel">
+                        <h3>Patient details</h3>
+                        <div class="queue-item">
+                            <div>
+                                <strong id="patient-name">—</strong>
+                                <div class="small-muted" id="patient-age">Age: —</div>
+                                <div class="small-muted" id="patient-symptoms">Symptoms: —</div>
+                            </div>
+                            <span class="badge warning">In consultation</span>
+                        </div>
+                        <div class="quick-actions" style="margin-top: 14px;">
+                            <button class="btn btn-primary" id="call-next-btn">Call next</button>
+                            <button class="btn btn-secondary" id="skip-btn">Skip</button>
+                            <button class="btn btn-ghost" id="mark-completed-btn">Complete</button>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <h3>Queue list</h3>
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Token</th>
+                                        <th>Name</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="queue-table-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/doctor.js"></script>
+</body>
+</html>
